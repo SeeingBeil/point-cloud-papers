@@ -1,6 +1,6 @@
 # Registration & Matching · `registration`
 
-共 **425** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **426** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -40,6 +40,7 @@
 - [GRIP: Gaussian Rendering as a Cross-Modal Bridge for Image-to-Point Cloud Registration](https://arxiv.org/abs/2609.25966) — `registration`
 - [IGASA: Integrated Geometry-Aware and Skip-Attention Modules for Enhanced Point Cloud Registration](https://arxiv.org/abs/2603.12719) — `registration` `autonomous driving`
 - [Image-to-Point Cloud Registration Made Easy with Rectified Flow-based LiDAR Upsampling](https://arxiv.org/abs/2607.14639) — `registration` `upsampling`
+- [Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios](https://arxiv.org/abs/2612.03804) — `registration` `normal estimation` `robustness`
 - [Iterative Differential Entropy Minimization (IDEM) method for fine rigid pairwise 3D Point Cloud Registration: A Focus on the Metric](https://arxiv.org/abs/2601.09601) — `registration`
 - [Mask 2D-3D: Adaptive Dual-Masked Autoencoder Network for Image-to-Point Cloud Registration](https://arxiv.org/abs/2609.18088) — `registration` `detection` `self-supervised`
 - [On Maximum Clique and Maximum Consensus Formulations in Point Cloud Registration](https://arxiv.org/abs/2610.27275) — `registration`

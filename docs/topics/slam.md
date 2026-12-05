@@ -1,6 +1,6 @@
 # SLAM & Odometry · `slam`
 
-共 **108** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **109** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -21,6 +21,7 @@
 - [PinNet: Keypoint-Aware Learned Local Descriptors with Geometric Embedding for Loop Closure in LiDAR SLAM](https://arxiv.org/abs/2606.28637) — `slam`
 - [PointSLAM++: Robust Dense Neural Gaussian Point Cloud-based SLAM](https://arxiv.org/abs/2601.11617) — `slam` `localization` `reconstruction` `robustness`
 - [Self-supervised Geometry Reasoning for LiDAR Simultaneous Localization and Mapping](https://arxiv.org/abs/2606.30166) — `slam` `localization` `self-supervised`
+- [UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions](https://arxiv.org/abs/2612.05393) — `slam` `multi-modal`
 - [Unsigned Distance Maps on 2D Point Cloud Registration](https://arxiv.org/abs/2609.25932) — `registration` `slam` `localization` — [code](https://github.com/INESCTEC/ricoslam)
 ## 2025
 

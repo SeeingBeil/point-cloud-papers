@@ -1,9 +1,12 @@
 # Normal Estimation · `normal estimation`
 
-共 **27** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **28** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
+## 2026
+
+- [Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios](https://arxiv.org/abs/2612.03804) — `registration` `normal estimation` `robustness`
 ## 2025
 
 - [LiSu: A Dataset and Method for LiDAR Surface Normal Estimation](https://arxiv.org/abs/2503.08601) — `normal estimation` `dataset`

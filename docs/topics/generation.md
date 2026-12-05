@@ -1,6 +1,6 @@
 # Generation & Diffusion · `generation`
 
-共 **326** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **327** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -55,6 +55,7 @@
 - [RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds](https://arxiv.org/abs/2610.23898) — `generation`
 - [RigPAPR: Rig-Based Animation of Static Neural Point Clouds from a Fixed-Viewpoint Video](https://arxiv.org/abs/2606.06685) — `generation` `reconstruction` `monocular`
 - [RS2AD-LiDAR: End-to-End Autonomous Driving LiDAR Data Generation from Roadside Sensor Observations](https://arxiv.org/abs/2605.23406) — `generation` `autonomous driving`
+- [STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification](https://arxiv.org/abs/2612.03675) — `generation` `autonomous driving`
 - [Synthetic LiDAR Data Generation and Deterministic Downsampling for Point Cloud Classification on the Edge](https://arxiv.org/abs/2608.07106) — `classification` `generation`
 - [TokenFlow: Latent Token Rectified Flow Matching for 3D Point Cloud Generation](https://arxiv.org/abs/2610.27418) — `generation`
 - [ZVeC: A Zero-Shot Framework for Instance-Level Vehicle Extraction and Generative Point Cloud Completion](https://arxiv.org/abs/2609.24825) — `completion` `generation` `reconstruction` `open-vocabulary`

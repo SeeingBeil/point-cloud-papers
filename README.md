@@ -5,13 +5,14 @@
   <sub>Curated papers on 3D point clouds and LiDAR perception, 2021–present. Synced with arXiv.</sub>
 </p>
 
-[![Papers](https://img.shields.io/badge/papers-4333-blue)](#-papers)
+[![Papers](https://img.shields.io/badge/papers-4339-blue)](#-papers)
 [![With code](https://img.shields.io/badge/with_code-242-brightgreen)](#-papers)
 [![Datasets](https://img.shields.io/badge/datasets-index-orange)](DATASETS.md)
-[![Update](https://img.shields.io/badge/last_update-2026-11-16-lightgrey)](#)
+[![Update](https://img.shields.io/badge/last_update-2026-12-05-lightgrey)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-
+> 本列表由 `scripts/build.py` 从 [`data/entries.json`](data/entries.json) 自动生成，**请勿直接编辑本文件**。
+> This README is generated. Add papers by editing `data/entries.json` (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## 目录 / Contents
 
@@ -25,24 +26,24 @@
 
 | 任务 | 篇数 | 列表 |
 |:--|--:|:--|
-| `segmentation` | 685 | [查看](docs/topics/segmentation.md) |
+| `segmentation` | 686 | [查看](docs/topics/segmentation.md) |
 | `detection` | 637 | [查看](docs/topics/detection.md) |
-| `autonomous driving` | 474 | [查看](docs/topics/autonomous-driving.md) |
+| `autonomous driving` | 475 | [查看](docs/topics/autonomous-driving.md) |
 | `reconstruction` | 429 | [查看](docs/topics/reconstruction.md) |
-| `registration` | 425 | [查看](docs/topics/registration.md) |
+| `registration` | 426 | [查看](docs/topics/registration.md) |
 | `efficiency` | 354 | [查看](docs/topics/efficiency.md) |
-| `generation` | 326 | [查看](docs/topics/generation.md) |
-| `robustness` | 285 | [查看](docs/topics/robustness.md) |
+| `generation` | 327 | [查看](docs/topics/generation.md) |
+| `robustness` | 286 | [查看](docs/topics/robustness.md) |
 | `localization` | 264 | [查看](docs/topics/localization.md) |
-| `multi-modal` | 238 | [查看](docs/topics/multi-modal.md) |
+| `multi-modal` | 240 | [查看](docs/topics/multi-modal.md) |
 | `classification` | 211 | [查看](docs/topics/classification.md) |
 | `self-supervised` | 204 | [查看](docs/topics/self-supervised.md) |
 | `compression` | 200 | [查看](docs/topics/compression.md) |
 | `completion` | 188 | [查看](docs/topics/completion.md) |
 | `tracking` | 125 | [查看](docs/topics/tracking.md) |
 | `dataset` | 121 | [查看](docs/topics/dataset.md) |
+| `slam` | 109 | [查看](docs/topics/slam.md) |
 | `gaussian-splatting` | 108 | [查看](docs/topics/gaussian-splatting.md) |
-| `slam` | 108 | [查看](docs/topics/slam.md) |
 | `denoising` | 86 | [查看](docs/topics/denoising.md) |
 | `upsampling` | 82 | [查看](docs/topics/upsampling.md) |
 | `pre-training` | 81 | [查看](docs/topics/pre-training.md) |
@@ -54,14 +55,14 @@
 | `domain adaptation` | 35 | [查看](docs/topics/domain-adaptation.md) |
 | `anomaly detection` | 32 | [查看](docs/topics/anomaly-detection.md) |
 | `vision-language` | 29 | [查看](docs/topics/vision-language.md) |
-| `normal estimation` | 27 | [查看](docs/topics/normal-estimation.md) |
+| `normal estimation` | 28 | [查看](docs/topics/normal-estimation.md) |
 | `occupancy prediction` | 13 | [查看](docs/topics/occupancy-prediction.md) |
 
 ---
 
 ## 论文 / Papers
 
-### 2026 <sub>(640)</sub>
+### 2026 <sub>(646)</sub>
 
 <details><summary><b>CVPR</b> · 57</summary>
 
@@ -404,7 +405,7 @@
 
 </details>
 
-<details><summary><b>arXiv</b> · 404</summary>
+<details><summary><b>arXiv</b> · 410</summary>
 
 - [2L-LSH: A Locality-Sensitive Hash Function-Based Method For Rapid Point Cloud Indexing](https://arxiv.org/abs/2604.21442) — `classification` `reconstruction`
 - [3D LULC classification using multispectral LiDAR and deep learning: current and prospective schemes](https://arxiv.org/abs/2605.22328) — `segmentation` `classification`
@@ -568,6 +569,7 @@
 - [Hierarchical Frequency-Domain Compression of Implicit Geometric Representations for Large-Scale Point Clouds](https://arxiv.org/abs/2609.32789) — `compression`
 - [How Sampling Strategy Affects Imbalance Mitigation in LiDAR Segmentation: A Study of Structured vs. Random Point-Based Architectures](https://arxiv.org/abs/2608.16673) — `segmentation`
 - [HuLiGen: Human LiDAR Generation from Parametric Body Models](https://arxiv.org/abs/2610.10196) — `generation`
+- [Human-in-the-Loop Dual-Branch Adaptation for Point Cloud Semantic Segmentation Under Domain Shift and Class Mismatch](https://arxiv.org/abs/2612.03265) — `segmentation`
 - [Hybrid-PCGC: Hybrid Point Cloud Geometry Compression Bridging Generalization-based Model and Implicit Neural Representation](https://arxiv.org/abs/2602.21662) — `compression` `autonomous driving`
 - [HyperDet: 3D Object Detection with Hyper 4D Radar Point Clouds](https://arxiv.org/abs/2602.11554) — `detection` `multi-modal`
 - [IGASA: Integrated Geometry-Aware and Skip-Attention Modules for Enhanced Point Cloud Registration](https://arxiv.org/abs/2603.12719) — `registration` `autonomous driving`
@@ -582,6 +584,7 @@
 - [Into the LidarVerse: A Real-Time Unified LiDAR World Model Across Tasks and Sensors](https://arxiv.org/abs/2610.19201) — `generation` `reconstruction` `efficiency`
 - [Invaria: Learning Scale and Density Invariance in Point Clouds via Next-Resolution Prediction](https://arxiv.org/abs/2605.15923)
 - [InvariantCloud: A Globally Invariant, Uniquely Indexed Point Cloud Framework for Robust 6-DoF Tactile Pose Tracking](https://arxiv.org/abs/2605.25216) — `tracking` `robustness`
+- [Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios](https://arxiv.org/abs/2612.03804) — `registration` `normal estimation` `robustness`
 - [IRGNN: Efficient Invariant Radar Graph Neural Network for Radar Point Cloud Object Detection](https://arxiv.org/abs/2608.14394) — `detection` `autonomous driving` `multi-modal` `efficiency`
 - [Iterative Differential Entropy Minimization (IDEM) method for fine rigid pairwise 3D Point Cloud Registration: A Focus on the Metric](https://arxiv.org/abs/2601.09601) — `registration`
 - [Joint Optimization of Storage and Loading for High-Performance 3D Point Cloud Data Processing](https://arxiv.org/abs/2603.16945) — `autonomous driving`
@@ -648,6 +651,7 @@
 - [NeuroAPS-Net: Neuro-Anatomically Aware Point Cloud Representation for Efficient Alzheimer's Disease Classification](https://arxiv.org/abs/2604.22883) — `classification` `efficiency`
 - [Neuromorphic LiDAR-based Bird's Eye View Object Detection using Energy-efficient Spiking Neural Networks](https://arxiv.org/abs/2605.25293) — `detection` `autonomous driving` `efficiency`
 - [Objective Quality Assessment of Point Clouds Using Multi-scale Implicit Structural Similarity](https://arxiv.org/abs/2601.01200)
+- [Occam's Radar: Relaxed Spectral Point Clouds for Unified Radar Perception](https://arxiv.org/abs/2612.03962) — `multi-modal`
 - [Octree-based Learned Point Cloud Geometry Compression: A Lossy Perspective](https://arxiv.org/abs/2603.28095) — `compression`
 - [Offline-Online Hierarchical 3D Global Relocalization With Synthetic LiDAR Sensing and Descriptor-Space Retrieval](https://arxiv.org/abs/2605.07741)
 - [On Exploring Input Resolution Scaling For Anytime LiDAR Object Detection](https://arxiv.org/abs/2607.08391) — `detection`
@@ -727,6 +731,7 @@
 - [RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds](https://arxiv.org/abs/2610.23898) — `generation`
 - [RigPAPR: Rig-Based Animation of Static Neural Point Clouds from a Fixed-Viewpoint Video](https://arxiv.org/abs/2606.06685) — `generation` `reconstruction` `monocular`
 - [Riverine Land Cover Mapping through Semantic Segmentation of Multispectral Point Clouds](https://arxiv.org/abs/2603.22230) — `segmentation`
+- [RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders](https://arxiv.org/abs/2612.05486)
 - [RoboShape: Information-Theoretic Point Cloud Representations for Privacy-Aware Robot Perception](https://arxiv.org/abs/2608.21380)
 - [Robust LIDAR Sensor-to-Sensor Domain Generalization via Accumulated-Point Scene Completion](https://arxiv.org/abs/2610.39516) — `segmentation` `completion` `robustness`
 - [Robust Reconstruction of Power Lines from Incomplete Mobile and Aerial LiDAR Data](https://arxiv.org/abs/2611.05197) — `detection` `reconstruction` `robustness`
@@ -762,6 +767,7 @@
 - [SPEM: Scan-Prior Entropy Modeling for LiDAR Point Cloud Compression](https://arxiv.org/abs/2611.16212) — `compression`
 - [SRENet: Spectral Re-Entry Network for Point Cloud Action Recognition](https://arxiv.org/abs/2606.03160) — `autonomous driving`
 - [SSC-Priors: Exploring Semantic and Visibility Priors to Boost Lidar Semantic Scene Completion](https://arxiv.org/abs/2609.17413) — `segmentation` `completion` `occupancy prediction`
+- [STAR: Seeing Through Any Rig for Camera-to-LiDAR Rectification](https://arxiv.org/abs/2612.03675) — `generation` `autonomous driving`
 - [Structure-First Point Cloud Learning with Mapper Region Graphs](https://arxiv.org/abs/2602.05522) — `classification`
 - [Sub-Footprint Effect Correction in FW-LiDAR Point Clouds via Intra-Footprint Target Unmixing](https://arxiv.org/abs/2605.09845) — `detection`
 - [SUMI: Scalable Unified Model for 3D Point Cloud Inference](https://arxiv.org/abs/2608.08115) — `completion` `reconstruction` `upsampling`
@@ -792,6 +798,7 @@
 - [TreeON: Reconstructing 3D Tree Point Clouds from Orthophotos and Heightmaps](https://arxiv.org/abs/2603.10996) — `reconstruction`
 - [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) — `efficiency`
 - [TriBand-BEV: Real-Time LiDAR-Only 3D Pedestrian Detection via Height-Aware BEV and High-Resolution Feature Fusion](https://arxiv.org/abs/2605.12220) — `detection` `BEV` `efficiency`
+- [UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions](https://arxiv.org/abs/2612.05393) — `slam` `multi-modal`
 - [UGD: An Unsupervised Geometric Distance for Evaluating Real-world Noisy Point Cloud Denoising](https://arxiv.org/abs/2604.16976) — `denoising`
 - [Uncertainty Evaluation to Support Safety of the Intended Functionality Analysis for Determining the Applicability of Performance Targets Across Triggering Conditions in ML-Based LiDAR Object Detection](https://arxiv.org/abs/2610.35092) — `detection`
 - [Uncertainty-aware Prototype Learning with Variational Inference for Few-shot Point Cloud Segmentation](https://arxiv.org/abs/2603.19757) — `segmentation`
@@ -1782,7 +1789,7 @@
 
 ## 说明 / Notes
 
-- 共 **4333** 篇（2021 年至今），其中 **242** 篇附带代码链接；年份为会议年份，纯 arXiv 为首次提交年份。
+- 共 **4339** 篇（2021 年至今），其中 **242** 篇附带代码链接；年份为会议年份，纯 arXiv 为首次提交年份。
 - 收录范围：点云相关（检测、分割、配准、补全、分类、跟踪、SLAM、生成、压缩、预训练等），不限于单一子方向。
 - 2021 年前的经典工作未收录；数据集见 [DATASETS.md](DATASETS.md)（不受年份限制）。
 - 每日自动同步：[`.github/workflows/arxiv-sync.yml`](.github/workflows/arxiv-sync.yml)。

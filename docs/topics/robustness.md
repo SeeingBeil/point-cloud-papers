@@ -1,6 +1,6 @@
 # Robustness & Adversarial · `robustness`
 
-共 **285** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **286** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -36,6 +36,7 @@
 - [GeGS-PCR: Effective and Robust 3D Point Cloud Registration with Two-Stage Color-Enhanced Geometric-3DGS Fusion](https://arxiv.org/abs/2604.17721) — `registration` `gaussian-splatting` `robustness`
 - [Generating Adversarial Events: A Motion-Aware Point Cloud Framework](https://arxiv.org/abs/2602.08230) — `autonomous driving` `robustness`
 - [InvariantCloud: A Globally Invariant, Uniquely Indexed Point Cloud Framework for Robust 6-DoF Tactile Pose Tracking](https://arxiv.org/abs/2605.25216) — `tracking` `robustness`
+- [Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios](https://arxiv.org/abs/2612.03804) — `registration` `normal estimation` `robustness`
 - [LR-SGS: Robust LiDAR-Reflectance-Guided Salient Gaussian Splatting for Self-Driving Scene Reconstruction](https://arxiv.org/abs/2603.12647) — `reconstruction` `gaussian-splatting` `autonomous driving` `robustness`
 - [PARTE: Plane-Assisted Robust Transformation Estimation for Point Cloud Registration](https://arxiv.org/abs/2609.25375) — `registration` `robustness`
 - [Point-Selection Fine-Tuning Framework for Robust Point Cloud Classification](https://arxiv.org/abs/2607.19711) — `classification` `robustness`
