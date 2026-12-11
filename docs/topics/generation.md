@@ -1,6 +1,6 @@
 # Generation & Diffusion · `generation`
 
-共 **326** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **327** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -51,6 +51,7 @@
 - [Physics-Aware Diffusion for LiDAR Point Cloud Densification](https://arxiv.org/abs/2603.26759) — `generation` `upsampling`
 - [Point as Skeleton: Accumulated Point Cloud Enhanced Autoregressive Generation for Closed-Loop Autonomous Driving Simulation](https://arxiv.org/abs/2607.06516) — `generation` `autonomous driving`
 - [Quartet of Diffusions: Structure-Aware Point Cloud Generation through Part and Symmetry Guidance](https://arxiv.org/abs/2601.20425) — `generation`
+- [RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation](https://arxiv.org/abs/2612.14907) — `generation` `denoising` `scene flow`
 - [Rethinking Point Clouds as Sequences: A Causal Next-Token Predictive Learning Framework](https://arxiv.org/abs/2605.17566) — `generation` `reconstruction` `self-supervised`
 - [RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds](https://arxiv.org/abs/2610.23898) — `generation`
 - [RigPAPR: Rig-Based Animation of Static Neural Point Clouds from a Fixed-Viewpoint Video](https://arxiv.org/abs/2606.06685) — `generation` `reconstruction` `monocular`

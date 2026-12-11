@@ -1,6 +1,6 @@
 # Scene Flow · `scene flow`
 
-共 **47** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **48** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -9,6 +9,7 @@
 - [PCSTracker: Long-Term Scene Flow Estimation for Point Cloud Sequences](https://arxiv.org/abs/2603.19762) — `scene flow`
 - [DiFF: Doppler-informed Flow Matching for Human Motion Flow](https://arxiv.org/abs/2609.39098) — `generation` `scene flow` — [code](https://github.com/keroseus/DiFF)
 - [CorrelationFlow: A Training-Free Geometric Approach for LiDAR Scene Flow Estimation](https://arxiv.org/abs/2607.29237) — `scene flow` `autonomous driving`
+- [RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation](https://arxiv.org/abs/2612.14907) — `generation` `denoising` `scene flow`
 - [SF3D-RGB: Scene Flow Estimation from Monocular Camera and Sparse LiDAR](https://arxiv.org/abs/2602.21699) — `scene flow` `monocular`
 ## 2025
 

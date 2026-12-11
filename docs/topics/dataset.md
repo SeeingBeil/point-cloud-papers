@@ -1,6 +1,6 @@
 # Datasets & Benchmarks · `dataset`
 
-共 **121** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **122** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -16,6 +16,7 @@
 - [DGS-Net: Learning Dexterous Grasps from Single-View Point Clouds via a Multi-Object Scene Dataset](https://arxiv.org/abs/2603.15410) — `dataset`
 - [Fog-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Recovering Fog-Hidden Objects](https://arxiv.org/abs/2611.16742) — `detection` `autonomous driving` `dataset`
 - [Industrial3D: A Water-Treatment TLS Point Cloud Dataset and Cross-Paradigm Benchmark for MEP Scene Understanding](https://arxiv.org/abs/2603.28660) — `dataset`
+- [INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins](https://arxiv.org/abs/2612.17098) — `dataset`
 - [Long-Tailed 3D Point Cloud Dataset Distillation](https://arxiv.org/abs/2607.26763) — `dataset`
 - [PCFootprint: A Large-Scale Dataset and Benchmark for Vectorized Building Footprint Extraction from Aerial LiDAR Point Clouds](https://arxiv.org/abs/2606.20455) — `dataset`
 - [ReaLiTy and LADS: A Unified Framework and Dataset Suite for LiDAR Adaptation Across Sensors and Adverse Weather Conditions](https://arxiv.org/abs/2604.10213) — `dataset`

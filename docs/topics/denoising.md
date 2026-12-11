@@ -1,6 +1,6 @@
 # Denoising & Filtering · `denoising`
 
-共 **86** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **87** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -16,6 +16,7 @@
 - [LiFlow: Flow Matching for 3D LiDAR Scene Completion](https://arxiv.org/abs/2602.02232) — `completion` `denoising` `autonomous driving`
 - [Manifold4D: Denoising on Point Cloud Rendered Manifolds for Video Re-shooting](https://arxiv.org/abs/2608.28174) — `denoising` `monocular`
 - [PointNDF: Cascaded Neural Displacement Fields for Point Cloud Denoising](https://arxiv.org/abs/2611.05411) — `denoising`
+- [RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation](https://arxiv.org/abs/2612.14907) — `generation` `denoising` `scene flow`
 - [Test-time Adaptation for Point Cloud Denoising under Unseen Noise](https://arxiv.org/abs/2610.27410) — `denoising`
 - [UGD: An Unsupervised Geometric Distance for Evaluating Real-world Noisy Point Cloud Denoising](https://arxiv.org/abs/2604.16976) — `denoising`
 ## 2025

@@ -1,6 +1,6 @@
 # Object Tracking · `tracking`
 
-共 **125** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **126** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -17,6 +17,7 @@
 - [Lightweight 3D LiDAR-Based UAV Tracking: An Adaptive Extended Kalman Filtering Approach](https://arxiv.org/abs/2603.09783) — `tracking` `efficiency`
 - [SAVTrack: Selective Vote Aggregation for Reliability-Aware Point Cloud Tracking](https://arxiv.org/abs/2609.16662) — `tracking`
 - [TFTrack: A Template-Free Framework for Efficient 3D Point Cloud Tracking](https://arxiv.org/abs/2609.07738) — `tracking` `efficiency`
+- [Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars](https://arxiv.org/abs/2612.12224) — `segmentation` `tracking`
 ## 2025
 
 - [Online Segment Any 3D Thing as Instance Tracking](https://arxiv.org/abs/2512.07599) — `segmentation` `tracking` — [code](https://github.com/AutoLab-SAI-SJTU/AutoSeg3D)
