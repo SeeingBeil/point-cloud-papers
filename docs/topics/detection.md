@@ -1,6 +1,6 @@
 # 3D Object Detection · `detection`
 
-共 **637** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **638** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -43,6 +43,7 @@
 - [An Open-Source LiDAR and Monocular Off-Road Autonomous Navigation Stack](https://arxiv.org/abs/2604.03096) — `detection` `monocular`
 - [Annotation-Free Detection of Drivable Areas and Curbs Leveraging LiDAR Point Cloud Maps](https://arxiv.org/abs/2603.27553) — `detection` `autonomous driving`
 - [Boundary Detection for High-Dimensional Point Clouds](https://arxiv.org/abs/2610.23590) — `detection`
+- [BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion](https://arxiv.org/abs/2612.16671) — `detection`
 - [Camera and LiDAR BEV Fusion for Cooperative 3D Object Detection on TUMTraf V2X](https://arxiv.org/abs/2606.12981) — `detection` `BEV`
 - [CedarCypress3D: an annotated UAV-LiDAR dataset of individual trees in planted cedar and cypress forests](https://arxiv.org/abs/2608.30149) — `detection` `dataset`
 - [Cross-Coordinate Correspondence Pruning for Image-to-Point Cloud Registration](https://arxiv.org/abs/2607.17200) — `registration` `detection` `efficiency`

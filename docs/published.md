@@ -1,6 +1,6 @@
 # 已正式发表 / Peer-reviewed only
 
-共 **1716** 篇（另有 2617 篇为 arXiv 预印本，见 [README](../../README.md)）。
+共 **1717** 篇（另有 2628 篇为 arXiv 预印本，见 [README](../../README.md)）。
 按会议/期刊分组，组内按年份倒序。
 
 ---
@@ -879,8 +879,9 @@
 - 2021 — [Teat Pose Estimation via RGBD Segmentation for Automated Milking](https://arxiv.org/abs/2105.09843) — `segmentation` — Workshop
 - 2021 — [Volumetric Propagation Network: Stereo-LiDAR Fusion for Long-Range Depth Estimation](https://arxiv.org/abs/2103.12964)
 
-## AAAI <sub>(131)</sub>
+## AAAI <sub>(132)</sub>
 
+- 2027 — [Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration](https://arxiv.org/abs/2612.16572) — `robustness`
 - 2026 — [3D-ANC: Adaptive Neural Collapse for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2511.07040) — `robustness`
 - 2026 — [Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models](https://arxiv.org/abs/2511.15311) — `open-vocabulary` `vision-language`
 - 2026 — [Adaptive Agent Selection and Interaction Network for Image-to-point cloud Registration](https://arxiv.org/abs/2511.05965) — `registration` `detection`

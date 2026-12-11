@@ -1,9 +1,12 @@
 # Robustness & Adversarial · `robustness`
 
-共 **285** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **286** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
+## 2027
+
+- [Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration](https://arxiv.org/abs/2612.16572) — `robustness`
 ## 2026
 
 - [APC: Transferable and Efficient Adversarial Point Counterattack for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2604.15708) — `robustness` `efficiency`

@@ -1,6 +1,6 @@
 # Open-vocabulary / Zero-shot · `open-vocabulary`
 
-共 **63** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **64** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -17,6 +17,7 @@
 - [JOPP-3D: Joint Open Vocabulary Semantic Segmentation on Point Clouds and Panoramas](https://arxiv.org/abs/2603.06168) — `segmentation` `open-vocabulary`
 - [3D-MRL: Nested Multimodal 3D Representations via Matryoshka Representation Learning](https://arxiv.org/abs/2608.29285) — `open-vocabulary` `multi-modal`
 - [Data-Efficient Semantic Segmentation of 3D Point Clouds via Open-Vocabulary Image Segmentation-based Pseudo-Labeling](https://arxiv.org/abs/2604.11007) — `segmentation` `open-vocabulary` `efficiency`
+- [Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors](https://arxiv.org/abs/2612.14063) — `segmentation` `open-vocabulary`
 - [PointVGGT: Zero-Shot Multiview RGB-D Point Cloud Registration with Visual Geometry Foundation Priors](https://arxiv.org/abs/2610.11612) — `registration` `open-vocabulary`
 - [When Point Clouds Outperform Pixels: Rethinking Zero-Shot Multimodal Anomaly Detection](https://arxiv.org/abs/2609.25793) — `detection` `localization` `open-vocabulary` `multi-modal`
 - [ZIL: Zero-shot Image-to-LiDAR Registration](https://arxiv.org/abs/2609.22716) — `registration` `autonomous driving` `open-vocabulary`
