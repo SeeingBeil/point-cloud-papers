@@ -1,6 +1,6 @@
 # Reconstruction · `reconstruction`
 
-共 **429** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **430** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -17,6 +17,7 @@
 - [One Video, One World: Turning Monocular Video into Physical 4D Scenes](https://arxiv.org/abs/2606.31388) — `reconstruction` `monocular`
 - [P-CORE: Self-Supervised Surface Consistency for Point-Based Neural Editing](https://arxiv.org/abs/2609.03349) — `reconstruction` `self-supervised`
 - [SA-ResGS: Self-Augmented Residual 3D Gaussian Splatting for Next Best View Selection](https://arxiv.org/abs/2601.03024) — `reconstruction` `gaussian-splatting`
+- [Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration](https://arxiv.org/abs/2612.26093) — `registration` `reconstruction`
 - [Diffusion Masked Pretraining for Dynamic Point Cloud](https://arxiv.org/abs/2605.03639) — `reconstruction` `pre-training`
 - [Not All Tasks Quantize Equally: Fisher-Guided Quantization for Visual Geometry Transformer](https://arxiv.org/abs/2605.15828) — `reconstruction` `efficiency`
 - [SurfSplat: Conquering Feedforward 2D Gaussian Splatting with Surface Continuity Priors](https://arxiv.org/abs/2602.02000) — `reconstruction` `gaussian-splatting`

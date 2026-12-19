@@ -1,6 +1,6 @@
 # Datasets & Benchmarks · `dataset`
 
-共 **121** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **122** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -13,6 +13,7 @@
 - [PC2Model: ISPRS benchmark on 3D point cloud to model registration](https://arxiv.org/abs/2604.19596) — `registration` `autonomous driving` `dataset`
 - [A multi-platform LiDAR dataset for standardized forest inventory measurement at long term ecological monitoring sites](https://arxiv.org/abs/2604.14635) — `dataset`
 - [CedarCypress3D: an annotated UAV-LiDAR dataset of individual trees in planted cedar and cypress forests](https://arxiv.org/abs/2608.30149) — `detection` `dataset`
+- [DAL-PCQA++: A Multi-Task Benchmark for Distortion-Level and Language-Driven Point Cloud Quality Assessment](https://arxiv.org/abs/2612.27810) — `dataset`
 - [DGS-Net: Learning Dexterous Grasps from Single-View Point Clouds via a Multi-Object Scene Dataset](https://arxiv.org/abs/2603.15410) — `dataset`
 - [Fog-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Recovering Fog-Hidden Objects](https://arxiv.org/abs/2611.16742) — `detection` `autonomous driving` `dataset`
 - [Industrial3D: A Water-Treatment TLS Point Cloud Dataset and Cross-Paradigm Benchmark for MEP Scene Understanding](https://arxiv.org/abs/2603.28660) — `dataset`
