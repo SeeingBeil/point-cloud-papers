@@ -5,13 +5,14 @@
   <sub>Curated papers on 3D point clouds and LiDAR perception, 2021–present. Synced with arXiv.</sub>
 </p>
 
-[![Papers](https://img.shields.io/badge/papers-4333-blue)](#-papers)
-[![With code](https://img.shields.io/badge/with_code-242-brightgreen)](#-papers)
+[![Papers](https://img.shields.io/badge/papers-4342-blue)](#-papers)
+[![With code](https://img.shields.io/badge/with_code-243-brightgreen)](#-papers)
 [![Datasets](https://img.shields.io/badge/datasets-index-orange)](DATASETS.md)
-[![Update](https://img.shields.io/badge/last_update-2026-11-16-lightgrey)](#)
+[![Update](https://img.shields.io/badge/last_update-2026-12-19-lightgrey)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-
+> 本列表由 `scripts/build.py` 从 [`data/entries.json`](data/entries.json) 自动生成，**请勿直接编辑本文件**。
+> This README is generated. Add papers by editing `data/entries.json` (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## 目录 / Contents
 
@@ -26,21 +27,21 @@
 | 任务 | 篇数 | 列表 |
 |:--|--:|:--|
 | `segmentation` | 685 | [查看](docs/topics/segmentation.md) |
-| `detection` | 637 | [查看](docs/topics/detection.md) |
+| `detection` | 638 | [查看](docs/topics/detection.md) |
 | `autonomous driving` | 474 | [查看](docs/topics/autonomous-driving.md) |
-| `reconstruction` | 429 | [查看](docs/topics/reconstruction.md) |
-| `registration` | 425 | [查看](docs/topics/registration.md) |
+| `reconstruction` | 430 | [查看](docs/topics/reconstruction.md) |
+| `registration` | 427 | [查看](docs/topics/registration.md) |
 | `efficiency` | 354 | [查看](docs/topics/efficiency.md) |
-| `generation` | 326 | [查看](docs/topics/generation.md) |
-| `robustness` | 285 | [查看](docs/topics/robustness.md) |
-| `localization` | 264 | [查看](docs/topics/localization.md) |
+| `generation` | 327 | [查看](docs/topics/generation.md) |
+| `robustness` | 287 | [查看](docs/topics/robustness.md) |
+| `localization` | 265 | [查看](docs/topics/localization.md) |
 | `multi-modal` | 238 | [查看](docs/topics/multi-modal.md) |
-| `classification` | 211 | [查看](docs/topics/classification.md) |
+| `classification` | 212 | [查看](docs/topics/classification.md) |
 | `self-supervised` | 204 | [查看](docs/topics/self-supervised.md) |
 | `compression` | 200 | [查看](docs/topics/compression.md) |
 | `completion` | 188 | [查看](docs/topics/completion.md) |
 | `tracking` | 125 | [查看](docs/topics/tracking.md) |
-| `dataset` | 121 | [查看](docs/topics/dataset.md) |
+| `dataset` | 122 | [查看](docs/topics/dataset.md) |
 | `gaussian-splatting` | 108 | [查看](docs/topics/gaussian-splatting.md) |
 | `slam` | 108 | [查看](docs/topics/slam.md) |
 | `denoising` | 86 | [查看](docs/topics/denoising.md) |
@@ -61,7 +62,7 @@
 
 ## 论文 / Papers
 
-### 2026 <sub>(640)</sub>
+### 2026 <sub>(649)</sub>
 
 <details><summary><b>CVPR</b> · 57</summary>
 
@@ -165,9 +166,10 @@
 
 </details>
 
-<details><summary><b>NeurIPS</b> · 13</summary>
+<details><summary><b>NeurIPS</b> · 14</summary>
 
 - [ControlFlow3D: Distilling Multi-View Knowledge into Latent Flow Matching for Point Cloud Upsampling](https://arxiv.org/abs/2610.21190) — `generation` `upsampling`
+- [Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration](https://arxiv.org/abs/2612.26093) — `registration` `reconstruction`
 - [Diffusion Masked Pretraining for Dynamic Point Cloud](https://arxiv.org/abs/2605.03639) — `reconstruction` `pre-training`
 - [FIND: Frequency Invariance Disentanglement for Test-Time Adaptation in LiDAR 3D Detection](https://arxiv.org/abs/2611.09170) — `detection`
 - [IGLOSS: Image Generation for Lidar Open-vocabulary Semantic Segmentation](https://arxiv.org/abs/2604.01361) — `segmentation` `generation` `open-vocabulary`
@@ -208,7 +210,7 @@
 
 </details>
 
-<details><summary><b>AAAI</b> · 29</summary>
+<details><summary><b>AAAI</b> · 30</summary>
 
 - [3D-ANC: Adaptive Neural Collapse for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2511.07040) — `robustness`
 - [Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models](https://arxiv.org/abs/2511.15311) — `open-vocabulary` `vision-language`
@@ -216,6 +218,7 @@
 - [BEVDilation: LiDAR-Centric Multi-Modal Fusion for 3D Object Detection](https://arxiv.org/abs/2512.02972) — `detection` `BEV` `multi-modal`
 - [CASL: Curvature-Augmented Self-supervised Learning for 3D Anomaly Detection](https://arxiv.org/abs/2511.12909) — `detection` `self-supervised` `anomaly detection`
 - [Certified L2-Norm Robustness of 3D Point Cloud Recognition in the Frequency Domain](https://arxiv.org/abs/2511.07029) — `classification` `autonomous driving` `robustness`
+- [CertSkip-FPS: Certified Update Skipping with Fused Scale-Adaptive Execution for Exact Farthest Point Sampling](https://arxiv.org/abs/2612.26257)
 - [Class-Partitioned VQ-VAE and Latent Flow Matching for Point Cloud Scene Generation](https://arxiv.org/abs/2601.12391) — `generation`
 - [CompTrack: Information Bottleneck-Guided Low-Rank Dynamic Token Compression for Point Cloud Tracking](https://arxiv.org/abs/2511.15580) — `tracking` `compression` `autonomous driving`
 - [DANCE: Density-agnostic and Class-aware Network for Point Cloud Completion](https://arxiv.org/abs/2511.07978) — `completion`
@@ -281,9 +284,10 @@
 
 </details>
 
-<details><summary><b>WACV</b> · 13</summary>
+<details><summary><b>WACV</b> · 14</summary>
 
 - [3D-BBDA: Backpropagation-Free Black-Box Domain Adaptation for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2611.03588) — `domain adaptation` `robustness`
+- [CloudCLIP: Leveraging Point Clouds for Geolocalization of Images](https://arxiv.org/abs/2612.28410) — `localization`
 - [Curve Skeletonization in Continuous domain for Meshes and Point Clouds](https://arxiv.org/abs/2605.25921)
 - [Do We Still Need Rotation-Invariant Architectures? A Statistical Robustness Benchmark for Point Cloud Classification](https://arxiv.org/abs/2611.03952) — `classification` `robustness` `dataset`
 - [Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection](https://arxiv.org/abs/2611.09521) — `detection` `multi-modal` `anomaly detection`
@@ -404,7 +408,7 @@
 
 </details>
 
-<details><summary><b>arXiv</b> · 404</summary>
+<details><summary><b>arXiv</b> · 410</summary>
 
 - [2L-LSH: A Locality-Sensitive Hash Function-Based Method For Rapid Point Cloud Indexing](https://arxiv.org/abs/2604.21442) — `classification` `reconstruction`
 - [3D LULC classification using multispectral LiDAR and deep learning: current and prospective schemes](https://arxiv.org/abs/2605.22328) — `segmentation` `classification`
@@ -427,6 +431,7 @@
 - [A Unified Non-Parametric and Interpretable Point Cloud Analysis via t-FCW Graph Representation](https://arxiv.org/abs/2605.15475) — `classification`
 - [A Vendor-Agnostic LiDAR Data Conversion System with Multi-Signal Detection and Multi-Format Output](https://arxiv.org/abs/2606.22881) — `detection`
 - [A Vision-Language Model (VLM)-based Pipeline for End-to-End Procedural Modeling of Field-Grown Maize from Point Clouds](https://arxiv.org/abs/2610.03468) — `segmentation` `vision-language`
+- [AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels](https://arxiv.org/abs/2612.26110) — [code](https://github.com/yandanshu/AA-LIO.git)
 - [Accelerating Large-scale Bundle Adjustment for LiDAR Mapping via Parallel Computing](https://arxiv.org/abs/2608.14266)
 - [Active Spiking Perception: The Membrane Potential as a Belief State for Anytime 3D Point Cloud Recognition](https://arxiv.org/abs/2608.19232)
 - [ACZ-GSeg: Adaptive Concentric Zone-based Two-stage Ground Segmentation for LiDAR Point Clouds](https://arxiv.org/abs/2607.12110) — `segmentation` `detection`
@@ -482,6 +487,7 @@
 - [CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration](https://arxiv.org/abs/2608.19536) — `registration` `robustness`
 - [Cyclops: LiDAR as a Camera That Dreams in Color](https://arxiv.org/abs/2608.16264) — `detection` — [code](https://github.com/IMRL/Cyclops)
 - [D-SLAMSpoof: An Environment-Agnostic LiDAR Spoofing Attack using Dynamic Point Cloud Injection](https://arxiv.org/abs/2603.11365) — `slam`
+- [DAL-PCQA++: A Multi-Task Benchmark for Distortion-Level and Language-Driven Point Cloud Quality Assessment](https://arxiv.org/abs/2612.27810) — `dataset`
 - [DAL-PCQA: Enabling Distortion-Level and Language-Driven Reasoning for Point Cloud Quality Assessment](https://arxiv.org/abs/2606.07938)
 - [DALD-PCAC: Density-Adaptive Learning Descriptor for Point Cloud Lossless Attribute Compression](https://arxiv.org/abs/2601.12261) — `compression`
 - [Damage Classification for 3D Point Cloud Data via 3D Data Analysis and Vision Foundation Model-based 2D Projections](https://arxiv.org/abs/2608.08955) — `classification` `pre-training`
@@ -647,9 +653,12 @@
 - [Neural Reconstruction of LiDAR Point Clouds under Jamming Attacks via Full-Waveform Representation and Simultaneous Laser Sensing](https://arxiv.org/abs/2604.00371) — `reconstruction` `autonomous driving`
 - [NeuroAPS-Net: Neuro-Anatomically Aware Point Cloud Representation for Efficient Alzheimer's Disease Classification](https://arxiv.org/abs/2604.22883) — `classification` `efficiency`
 - [Neuromorphic LiDAR-based Bird's Eye View Object Detection using Energy-efficient Spiking Neural Networks](https://arxiv.org/abs/2605.25293) — `detection` `autonomous driving` `efficiency`
+- [Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds](https://arxiv.org/abs/2612.28650) — `robustness`
+- [Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration](https://arxiv.org/abs/2612.27150) — `registration` `robustness`
 - [Objective Quality Assessment of Point Clouds Using Multi-scale Implicit Structural Similarity](https://arxiv.org/abs/2601.01200)
 - [Octree-based Learned Point Cloud Geometry Compression: A Lossy Perspective](https://arxiv.org/abs/2603.28095) — `compression`
 - [Offline-Online Hierarchical 3D Global Relocalization With Synthetic LiDAR Sensing and Descriptor-Space Retrieval](https://arxiv.org/abs/2605.07741)
+- [Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model](https://arxiv.org/abs/2612.27969) — `detection` `classification` `generation`
 - [On Exploring Input Resolution Scaling For Anytime LiDAR Object Detection](https://arxiv.org/abs/2607.08391) — `detection`
 - [On Maximum Clique and Maximum Consensus Formulations in Point Cloud Registration](https://arxiv.org/abs/2610.27275) — `registration`
 - [On the Efficacy of Self-Supervised Point Cloud Encoders for Efficient 3D Large Language Models](https://arxiv.org/abs/2607.29136) — `registration` `self-supervised` `efficiency`
@@ -778,6 +787,7 @@
 - [Test Time Adaptation Methods for Point Cloud Registration in Laparoscopic Surgery](https://arxiv.org/abs/2608.02883) — `registration`
 - [Test-time Adaptation for Point Cloud Denoising under Unseen Noise](https://arxiv.org/abs/2610.27410) — `denoising`
 - [TFTrack: A Template-Free Framework for Efficient 3D Point Cloud Tracking](https://arxiv.org/abs/2609.07738) — `tracking` `efficiency`
+- [The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity](https://arxiv.org/abs/2612.28101)
 - [The Role of Initialization in 3D Gaussian Splatting](https://arxiv.org/abs/2603.20714) — `gaussian-splatting` — [code](https://github.com/deivse/ivd_splat)
 - [The Role of Radiometric Features in Cross-Site Leaf-Wood Segmentation of LiDAR Point Clouds](https://arxiv.org/abs/2609.21903) — `segmentation`
 - [TokenFlow: Latent Token Rectified Flow Matching for 3D Point Cloud Generation](https://arxiv.org/abs/2610.27418) — `generation`
@@ -1782,7 +1792,7 @@
 
 ## 说明 / Notes
 
-- 共 **4333** 篇（2021 年至今），其中 **242** 篇附带代码链接；年份为会议年份，纯 arXiv 为首次提交年份。
+- 共 **4342** 篇（2021 年至今），其中 **243** 篇附带代码链接；年份为会议年份，纯 arXiv 为首次提交年份。
 - 收录范围：点云相关（检测、分割、配准、补全、分类、跟踪、SLAM、生成、压缩、预训练等），不限于单一子方向。
 - 2021 年前的经典工作未收录；数据集见 [DATASETS.md](DATASETS.md)（不受年份限制）。
 - 每日自动同步：[`.github/workflows/arxiv-sync.yml`](.github/workflows/arxiv-sync.yml)。

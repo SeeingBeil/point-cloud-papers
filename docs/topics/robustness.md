@@ -1,6 +1,6 @@
 # Robustness & Adversarial · `robustness`
 
-共 **285** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **287** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -37,6 +37,8 @@
 - [Generating Adversarial Events: A Motion-Aware Point Cloud Framework](https://arxiv.org/abs/2602.08230) — `autonomous driving` `robustness`
 - [InvariantCloud: A Globally Invariant, Uniquely Indexed Point Cloud Framework for Robust 6-DoF Tactile Pose Tracking](https://arxiv.org/abs/2605.25216) — `tracking` `robustness`
 - [LR-SGS: Robust LiDAR-Reflectance-Guided Salient Gaussian Splatting for Self-Driving Scene Reconstruction](https://arxiv.org/abs/2603.12647) — `reconstruction` `gaussian-splatting` `autonomous driving` `robustness`
+- [Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds](https://arxiv.org/abs/2612.28650) — `robustness`
+- [Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration](https://arxiv.org/abs/2612.27150) — `registration` `robustness`
 - [PARTE: Plane-Assisted Robust Transformation Estimation for Point Cloud Registration](https://arxiv.org/abs/2609.25375) — `registration` `robustness`
 - [Point-Selection Fine-Tuning Framework for Robust Point Cloud Classification](https://arxiv.org/abs/2607.19711) — `classification` `robustness`
 - [PointSLAM++: Robust Dense Neural Gaussian Point Cloud-based SLAM](https://arxiv.org/abs/2601.11617) — `slam` `localization` `reconstruction` `robustness`
