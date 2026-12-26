@@ -1,6 +1,6 @@
 # Registration & Matching · `registration`
 
-共 **425** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **426** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -20,6 +20,7 @@
 - [ReFineR: Single image to dense point cloud registration at pixel level with point splatting](https://arxiv.org/abs/2611.16583) — `registration` `detection`
 - [Angle-I2P: Angle-Consistent-Aware Hierarchical Attention for Cross-Modality Outlier Rejection](https://arxiv.org/abs/2605.04541) — `registration` `localization`
 - [PC2Model: ISPRS benchmark on 3D point cloud to model registration](https://arxiv.org/abs/2604.19596) — `registration` `autonomous driving` `dataset`
+- [4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences](https://arxiv.org/abs/2612.38684) — `registration` `robustness`
 - [A Differentiable Optimization Framework for Registering Sequential Bounding Boxes with Point Cloud Stream](https://arxiv.org/abs/2609.34103) — `registration`
 - [Adaptive Depth-Map-Guided Bundle Adjustment for Correspondence-Free Multi-View Point Cloud Registration](https://arxiv.org/abs/2609.01089) — `registration` `reconstruction`
 - [Beyond the Vehicle: Cooperative Localization by Fusing Point Clouds for GPS-Challenged Urban Scenarios](https://arxiv.org/abs/2602.03908) — `registration` `localization`

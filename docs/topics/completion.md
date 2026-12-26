@@ -1,6 +1,6 @@
 # Shape Completion · `completion`
 
-共 **188** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **189** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -39,6 +39,7 @@
 - [ZVeC: A Zero-Shot Framework for Instance-Level Vehicle Extraction and Generative Point Cloud Completion](https://arxiv.org/abs/2609.24825) — `completion` `generation` `reconstruction` `open-vocabulary`
 ## 2025
 
+- [ComAgent3D: An Agentic System for Point Cloud Completion in the Wild](https://arxiv.org/abs/2612.38553) — `completion` `reconstruction`
 - [GenPC: Zero-shot Point Cloud Completion via 3D Generative Priors](https://arxiv.org/abs/2502.19896) — `completion` `generation` `open-vocabulary`
 - [Parametric Point Cloud Completion for Polygonal Surface Reconstruction](https://arxiv.org/abs/2503.08363) — `completion` `reconstruction`
 - [ProtoDepth: Unsupervised Continual Depth Completion with Prototypes](https://arxiv.org/abs/2503.12745) — `completion` `reconstruction`

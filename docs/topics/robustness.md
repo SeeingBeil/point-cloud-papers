@@ -1,6 +1,6 @@
 # Robustness & Adversarial · `robustness`
 
-共 **285** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **286** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -25,6 +25,7 @@
 - [Geometry-Aware Fisheye-LiDAR Fusion for Robust 3D Object Detection in Low-Overlap Setups](https://arxiv.org/abs/2606.08844) — `detection` `robustness`
 - [PROBE: Probabilistic Occupancy BEV Encoding with Analytical Translation Robustness for 3D Place Recognition](https://arxiv.org/abs/2603.05965) — `localization` `BEV` `robustness`
 - [LCF3D: A Robust and Real-Time Late-Cascade Fusion Framework for 3D Object Detection in Autonomous Driving](https://arxiv.org/abs/2601.09812) — `detection` `autonomous driving` `robustness` `efficiency`
+- [4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences](https://arxiv.org/abs/2612.38684) — `registration` `robustness`
 - [A Numerically-Robust ROS 2 Port of iG-LIO: Diagnosing and Fixing Toolchain-Induced Failures in Incremental GICP LiDAR-Inertial Odometry](https://arxiv.org/abs/2607.09947) — `robustness`
 - [A Robust Point Cloud Analysis Framework Inspired By Primary Visual Cortex](https://arxiv.org/abs/2606.14292) — `robustness`
 - [Beyond Defenses: Manifold-Aligned Regularization for Intrinsic 3D Point Cloud Robustness](https://arxiv.org/abs/2605.07590) — `robustness`
