@@ -5,13 +5,14 @@
   <sub>Curated papers on 3D point clouds and LiDAR perception, 2021–present. Synced with arXiv.</sub>
 </p>
 
-[![Papers](https://img.shields.io/badge/papers-4333-blue)](#-papers)
+[![Papers](https://img.shields.io/badge/papers-4337-blue)](#-papers)
 [![With code](https://img.shields.io/badge/with_code-242-brightgreen)](#-papers)
 [![Datasets](https://img.shields.io/badge/datasets-index-orange)](DATASETS.md)
-[![Update](https://img.shields.io/badge/last_update-2026-11-16-lightgrey)](#)
+[![Update](https://img.shields.io/badge/last_update-2026-12-26-lightgrey)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-
+> 本列表由 `scripts/build.py` 从 [`data/entries.json`](data/entries.json) 自动生成，**请勿直接编辑本文件**。
+> This README is generated. Add papers by editing `data/entries.json` (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## 目录 / Contents
 
@@ -25,20 +26,20 @@
 
 | 任务 | 篇数 | 列表 |
 |:--|--:|:--|
-| `segmentation` | 685 | [查看](docs/topics/segmentation.md) |
+| `segmentation` | 686 | [查看](docs/topics/segmentation.md) |
 | `detection` | 637 | [查看](docs/topics/detection.md) |
 | `autonomous driving` | 474 | [查看](docs/topics/autonomous-driving.md) |
-| `reconstruction` | 429 | [查看](docs/topics/reconstruction.md) |
-| `registration` | 425 | [查看](docs/topics/registration.md) |
+| `reconstruction` | 430 | [查看](docs/topics/reconstruction.md) |
+| `registration` | 426 | [查看](docs/topics/registration.md) |
 | `efficiency` | 354 | [查看](docs/topics/efficiency.md) |
 | `generation` | 326 | [查看](docs/topics/generation.md) |
-| `robustness` | 285 | [查看](docs/topics/robustness.md) |
+| `robustness` | 286 | [查看](docs/topics/robustness.md) |
 | `localization` | 264 | [查看](docs/topics/localization.md) |
 | `multi-modal` | 238 | [查看](docs/topics/multi-modal.md) |
 | `classification` | 211 | [查看](docs/topics/classification.md) |
 | `self-supervised` | 204 | [查看](docs/topics/self-supervised.md) |
 | `compression` | 200 | [查看](docs/topics/compression.md) |
-| `completion` | 188 | [查看](docs/topics/completion.md) |
+| `completion` | 189 | [查看](docs/topics/completion.md) |
 | `tracking` | 125 | [查看](docs/topics/tracking.md) |
 | `dataset` | 121 | [查看](docs/topics/dataset.md) |
 | `gaussian-splatting` | 108 | [查看](docs/topics/gaussian-splatting.md) |
@@ -61,7 +62,7 @@
 
 ## 论文 / Papers
 
-### 2026 <sub>(640)</sub>
+### 2026 <sub>(643)</sub>
 
 <details><summary><b>CVPR</b> · 57</summary>
 
@@ -404,11 +405,12 @@
 
 </details>
 
-<details><summary><b>arXiv</b> · 404</summary>
+<details><summary><b>arXiv</b> · 407</summary>
 
 - [2L-LSH: A Locality-Sensitive Hash Function-Based Method For Rapid Point Cloud Indexing](https://arxiv.org/abs/2604.21442) — `classification` `reconstruction`
 - [3D LULC classification using multispectral LiDAR and deep learning: current and prospective schemes](https://arxiv.org/abs/2605.22328) — `segmentation` `classification`
 - [3DTMDet: A Dual-Path Synergy Network of Transformer and SSM for 3D Object Detection in Point Clouds](https://arxiv.org/abs/2605.15546) — `detection`
+- [4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences](https://arxiv.org/abs/2612.38684) — `registration` `robustness`
 - [4DGS-WAM: Bridging Past and Future with an Object-Centric World Action Model based on 4D Gaussian Splatting](https://arxiv.org/abs/2608.25956) — `gaussian-splatting`
 - [A B-Spline Function Based 3D Point Cloud Unwrapping Scheme for 3D Fingerprint Recognition and Identification](https://arxiv.org/abs/2604.16546)
 - [A Clinical Point Cloud Paradigm for In-Hospital Mortality Prediction from Multi-Level Incomplete Multimodal EHRs](https://arxiv.org/abs/2604.04614) — `multi-modal`
@@ -611,6 +613,7 @@
 - [Lightweight Super Resolution-enabled Coding Model for the JPEG Pleno Learning-based Point Cloud Coding Standard](https://arxiv.org/abs/2602.00863) — `efficiency`
 - [LIORNet: Self-Supervised LiDAR Snow Removal Framework for Autonomous Driving under Adverse Weather Conditions](https://arxiv.org/abs/2603.19936) — `detection` `self-supervised` `autonomous driving`
 - [LitS: A novel Neighborhood Descriptor for Point Clouds](https://arxiv.org/abs/2602.04838)
+- [LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors](https://arxiv.org/abs/2612.39901)
 - [LiZIP: An Auto-Regressive Compression Framework for LiDAR Point Clouds](https://arxiv.org/abs/2603.23162) — `compression`
 - [LmPT: Conditional Point Transformer for Anatomical Landmark Detection on 3D Point Clouds](https://arxiv.org/abs/2602.02808) — `detection`
 - [LO-World: Unified BEV Latent Modeling for Joint 4D Occupancy and LiDAR Forecasting](https://arxiv.org/abs/2611.11912) — `BEV`
@@ -684,6 +687,7 @@
 - [Point-Wise Geometry-Aware Transformer for Partial-to-Full Point Cloud Registration in Computer-Assisted Surgery](https://arxiv.org/abs/2606.13488) — `registration`
 - [Point2Radio: A Foundation Model for Cross-Scene Radio Fields from Material-Aware Point Clouds](https://arxiv.org/abs/2607.28994) — `pre-training`
 - [PointCHR: Point Cloud Analysis via Curvature-Aware Hyperbolic Rectification](https://arxiv.org/abs/2607.24052)
+- [PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation](https://arxiv.org/abs/2612.41213) — `segmentation`
 - [PointCSP: Cross-Sample Semantic Propagation and Stability Preservation in Self-Supervised Point Cloud Learning](https://arxiv.org/abs/2605.01759) — `self-supervised`
 - [PointLLM-R: Enhancing 3D Point Cloud Reasoning via Chain-of-Thought](https://arxiv.org/abs/2605.22013)
 - [PointNDF: Cascaded Neural Displacement Fields for Point Cloud Denoising](https://arxiv.org/abs/2611.05411) — `denoising`
@@ -814,9 +818,9 @@
 </details>
 
 
-### 2025 <sub>(831)</sub>
+### 2025 <sub>(832)</sub>
 
-<details><summary><b>CVPR</b> · 52</summary>
+<details><summary><b>CVPR</b> · 53</summary>
 
 - [3D-AVS: LiDAR-based 3D Auto-Vocabulary Segmentation](https://arxiv.org/abs/2406.09126) — `segmentation` `detection` `open-vocabulary` — Workshop
 - [4Deform: Neural Surface Deformation for Robust Shape Interpolation](https://arxiv.org/abs/2502.20208) — `robustness`
@@ -825,6 +829,7 @@
 - [CAP-Net: A Unified Network for 6D Pose and Size Estimation of Categorical Articulated Parts from a Single RGB-D Image](https://arxiv.org/abs/2504.11230) — `segmentation`
 - [CMMLoc: Advancing Text-to-PointCloud Localization with Cauchy-Mixture-Model Based Framework](https://arxiv.org/abs/2503.02593) — `localization`
 - [ColabSfM: Collaborative Structure-from-Motion by Point Cloud Registration](https://arxiv.org/abs/2503.17093) — `registration`
+- [ComAgent3D: An Agentic System for Point Cloud Completion in the Wild](https://arxiv.org/abs/2612.38553) — `completion` `reconstruction`
 - [CoMapGS: Covisibility Map-based Gaussian Splatting for Sparse Novel View Synthesis](https://arxiv.org/abs/2503.20998) — `gaussian-splatting`
 - [DSPNet: Dual-vision Scene Perception for Robust 3D Question Answering](https://arxiv.org/abs/2503.03190) — `robustness`
 - [Ev-3DOD: Pushing the Temporal Boundaries of 3D Object Detection with Event Cameras](https://arxiv.org/abs/2502.19630) — `detection` `autonomous driving`
@@ -1782,7 +1787,7 @@
 
 ## 说明 / Notes
 
-- 共 **4333** 篇（2021 年至今），其中 **242** 篇附带代码链接；年份为会议年份，纯 arXiv 为首次提交年份。
+- 共 **4337** 篇（2021 年至今），其中 **242** 篇附带代码链接；年份为会议年份，纯 arXiv 为首次提交年份。
 - 收录范围：点云相关（检测、分割、配准、补全、分类、跟踪、SLAM、生成、压缩、预训练等），不限于单一子方向。
 - 2021 年前的经典工作未收录；数据集见 [DATASETS.md](DATASETS.md)（不受年份限制）。
 - 每日自动同步：[`.github/workflows/arxiv-sync.yml`](.github/workflows/arxiv-sync.yml)。

@@ -1,6 +1,6 @@
 # Reconstruction · `reconstruction`
 
-共 **429** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **430** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -99,6 +99,7 @@
 - [ZVeC: A Zero-Shot Framework for Instance-Level Vehicle Extraction and Generative Point Cloud Completion](https://arxiv.org/abs/2609.24825) — `completion` `generation` `reconstruction` `open-vocabulary`
 ## 2025
 
+- [ComAgent3D: An Agentic System for Point Cloud Completion in the Wild](https://arxiv.org/abs/2612.38553) — `completion` `reconstruction`
 - [Learning Bijective Surface Parameterization for Inferring Signed Distance Functions from Sparse Point Clouds with Grid Deformation](https://arxiv.org/abs/2503.23670) — `reconstruction`
 - [MESC-3D:Mining Effective Semantic Cues for 3D Reconstruction from a Single Image](https://arxiv.org/abs/2502.20861) — `reconstruction`
 - [OffsetOPT: Explicit Surface Reconstruction without Normals](https://arxiv.org/abs/2503.15763) — `reconstruction`

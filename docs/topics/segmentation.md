@@ -1,6 +1,6 @@
 # Semantic / Instance Segmentation · `segmentation`
 
-共 **685** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **686** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -70,6 +70,7 @@
 - [MSSP: Multi-Scale Spatially-Constrained Partition for Unsupervised Semantic Segmentation of 3D Point Clouds](https://arxiv.org/abs/2609.06959) — `segmentation`
 - [Multi-level latent-diffusion adaptation for cross-region point cloud segmentation of ancient terraces](https://arxiv.org/abs/2611.18033) — `segmentation` `detection`
 - [PlantC2USeg: Cross-Scale Consistent Pre-Training for Few-Shot Unified Plant Point Cloud Segmentation](https://arxiv.org/abs/2609.02860) — `segmentation` `pre-training`
+- [PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation](https://arxiv.org/abs/2612.41213) — `segmentation`
 - [PT-WNO: Point Transformer with Wavelet Neural Operator for 3D Point Cloud Semantic Segmentation](https://arxiv.org/abs/2606.11466) — `segmentation`
 - [R4Tun: LLM-guided adaptive segmental tunnel lining segmentation in point clouds](https://arxiv.org/abs/2609.11360) — `segmentation` `vision-language`
 - [RAHF-Net: Range-Aware Heterogeneous Fusion for LiDAR-Assisted RGB Semantic Segmentation](https://arxiv.org/abs/2610.25400) — `segmentation`
