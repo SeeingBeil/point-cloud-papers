@@ -1,6 +1,6 @@
 # 已正式发表 / Peer-reviewed only
 
-共 **1716** 篇（另有 2617 篇为 arXiv 预印本，见 [README](../../README.md)）。
+共 **1719** 篇（另有 2623 篇为 arXiv 预印本，见 [README](../../README.md)）。
 按会议/期刊分组，组内按年份倒序。
 
 ---
@@ -1385,9 +1385,11 @@
 - 2021 — [EllipsoidNet: Ellipsoid Representation for Point Cloud Classification and Segmentation](https://arxiv.org/abs/2103.02517) — `segmentation` `classification`
 - 2021 — [Geometry-Aware Hierarchical Bayesian Learning on Manifolds](https://arxiv.org/abs/2111.00184) — `classification`
 
-## ICLR <sub>(46)</sub>
+## ICLR <sub>(48)</sub>
 
 - 2026 — [Adaptive Augmentation-Aware Latent Learning for Robust LiDAR Semantic Segmentation](https://arxiv.org/abs/2603.01074) — `segmentation` `robustness`
+- 2026 — [Circular Topological Transforms: Geometric Chirality with Completeness](https://arxiv.org/abs/2612.51048)
+- 2026 — [CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark](https://arxiv.org/abs/2612.50188) — `dataset`
 - 2026 — [Point-Focused Attention Meets Context-Scan State Space: Robust Biological Visual Perception for Point Cloud Representation](https://arxiv.org/abs/2610.11342) — `robustness`
 - 2026 — [Pointy - A Lightweight Transformer for Point Cloud Foundation Models](https://arxiv.org/abs/2603.10963) — `efficiency` — Workshop
 - 2026 — [Segment Any Events with Language](https://arxiv.org/abs/2601.23159) — `segmentation` `open-vocabulary`
@@ -1524,7 +1526,7 @@
 - 2021 — [RefRec: Pseudo-labels Refinement via Shape Reconstruction for Unsupervised 3D Domain Adaptation](https://arxiv.org/abs/2110.11036) — `classification` `reconstruction` `domain adaptation` — [code](https://github.com/CVLAB-Unibo/RefRec)
 - 2021 — [Representing Shape Collections with Alignment-Aware Linear Models](https://arxiv.org/abs/2109.01605)
 
-## BMVC <sub>(36)</sub>
+## BMVC <sub>(37)</sub>
 
 - 2026 — [3D-MRL: Nested Multimodal 3D Representations via Matryoshka Representation Learning](https://arxiv.org/abs/2608.29285) — `open-vocabulary` `multi-modal`
 - 2026 — [Depth-Guided Privacy-Preserving Visual Localization Using 3D Sphere Clouds](https://arxiv.org/abs/2605.00562) — `localization`
@@ -1534,6 +1536,7 @@
 - 2026 — [GEKey: Learning Geodesic Eccentric 3D Keypoints via Self-Supervision](https://arxiv.org/abs/2611.07677) — `detection`
 - 2026 — [Hyper^2: Unleashing Hyperbolic Geometry's Full Potential via Dual-Space Consistency](https://arxiv.org/abs/2608.22238) — `completion`
 - 2026 — [ReFineR: Single image to dense point cloud registration at pixel level with point splatting](https://arxiv.org/abs/2611.16583) — `registration` `detection`
+- 2026 — [Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds](https://arxiv.org/abs/2612.50060) — `registration` `segmentation` `robustness`
 - 2025 — [Generative Data Augmentation for Object Point Cloud Segmentation](https://arxiv.org/abs/2505.17783) — `segmentation` `generation` `denoising`
 - 2025 — [Hierarchical Image-Guided 3D Point Cloud Segmentation in Industrial Scenes via Multi-View Bayesian Fusion](https://arxiv.org/abs/2512.06882) — `segmentation`
 - 2025 — [Improving Multimodal Distillation for 3D Semantic Segmentation under Domain Shift](https://arxiv.org/abs/2511.17455) — `segmentation` `multi-modal`

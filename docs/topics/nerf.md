@@ -1,6 +1,6 @@
 # NeRF / Neural Fields · `nerf`
 
-共 **38** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **39** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -11,6 +11,7 @@
 - [Efficient Dense Matching for Enhanced Gaussian Splatting Using AV1 Motion Vectors](https://arxiv.org/abs/2605.14629) — `reconstruction` `nerf` `gaussian-splatting` `efficiency`
 - [Neural LiDAR Bundle Adjustment](https://arxiv.org/abs/2607.04169) — `reconstruction` `nerf`
 - [Pi-GS: Sparse-View Gaussian Splatting with Dense π^3 Initialization](https://arxiv.org/abs/2602.03327) — `nerf` `gaussian-splatting`
+- [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](https://arxiv.org/abs/2612.47553) — `nerf` `gaussian-splatting` — [code](https://github.com/KunalChavan245/3D-scene-reconstruction-from-few-images)
 ## 2025
 
 - [Sparse Point Cloud Patches Rendering via Splitting 2D Gaussians](https://arxiv.org/abs/2505.09413) — `nerf`

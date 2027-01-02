@@ -1,6 +1,6 @@
 # Robustness & Adversarial · `robustness`
 
-共 **285** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **286** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -21,6 +21,7 @@
 - [Certified L2-Norm Robustness of 3D Point Cloud Recognition in the Frequency Domain](https://arxiv.org/abs/2511.07029) — `classification` `autonomous driving` `robustness`
 - [3D-BBDA: Backpropagation-Free Black-Box Domain Adaptation for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2611.03588) — `domain adaptation` `robustness`
 - [Do We Still Need Rotation-Invariant Architectures? A Statistical Robustness Benchmark for Point Cloud Classification](https://arxiv.org/abs/2611.03952) — `classification` `robustness` `dataset`
+- [Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds](https://arxiv.org/abs/2612.50060) — `registration` `segmentation` `robustness`
 - [FIRE-LIVWO: Robust LiDAR-Inertial-Visual-Wheel Odometry via Failure-Immune mmWave Radar Enhancement](https://arxiv.org/abs/2609.05325) — `slam` `multi-modal` `robustness`
 - [Geometry-Aware Fisheye-LiDAR Fusion for Robust 3D Object Detection in Low-Overlap Setups](https://arxiv.org/abs/2606.08844) — `detection` `robustness`
 - [PROBE: Probabilistic Occupancy BEV Encoding with Analytical Translation Robustness for 3D Place Recognition](https://arxiv.org/abs/2603.05965) — `localization` `BEV` `robustness`

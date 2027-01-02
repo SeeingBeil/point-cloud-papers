@@ -1,6 +1,6 @@
 # Registration & Matching · `registration`
 
-共 **425** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **426** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -18,6 +18,7 @@
 - [SAGE: Semantic-Augmented Geometric Experts for Point Cloud Registration](https://arxiv.org/abs/2610.36658) — `registration` `reconstruction`
 - [End-to-End LiDAR optimization for 3D point cloud registration](https://arxiv.org/abs/2602.10492) — `registration`
 - [ReFineR: Single image to dense point cloud registration at pixel level with point splatting](https://arxiv.org/abs/2611.16583) — `registration` `detection`
+- [Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds](https://arxiv.org/abs/2612.50060) — `registration` `segmentation` `robustness`
 - [Angle-I2P: Angle-Consistent-Aware Hierarchical Attention for Cross-Modality Outlier Rejection](https://arxiv.org/abs/2605.04541) — `registration` `localization`
 - [PC2Model: ISPRS benchmark on 3D point cloud to model registration](https://arxiv.org/abs/2604.19596) — `registration` `autonomous driving` `dataset`
 - [A Differentiable Optimization Framework for Registering Sequential Bounding Boxes with Point Cloud Stream](https://arxiv.org/abs/2609.34103) — `registration`
