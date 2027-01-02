@@ -1,6 +1,6 @@
 # Gaussian Splatting · `gaussian-splatting`
 
-共 **108** 篇 · 返回 [索引](../../README.md#-browse-by-task)
+共 **110** 篇 · 返回 [索引](../../README.md#-browse-by-task)
 
 ---
 
@@ -30,6 +30,7 @@
 - [GTLR-GS: Geometry-Texture Aware LiDAR-Regularized 3D Gaussian Splatting for Realistic Scene Reconstruction](https://arxiv.org/abs/2603.23192) — `reconstruction` `gaussian-splatting`
 - [InstantHDR: Single-forward Gaussian Splatting Initialization for HDR 3D Reconstruction](https://arxiv.org/abs/2603.11298) — `reconstruction` `gaussian-splatting`
 - [LiDAR-EVS: Enhance Extrapolated View Synthesis for 3D Gaussian Splatting with Pseudo-LiDAR Supervision](https://arxiv.org/abs/2603.14763) — `gaussian-splatting` `autonomous driving`
+- [Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis](https://arxiv.org/abs/2612.48734) — `reconstruction` `gaussian-splatting` `multi-modal`
 - [LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](https://arxiv.org/abs/2610.04351) — `gaussian-splatting` `efficiency`
 - [LR-SGS: Robust LiDAR-Reflectance-Guided Salient Gaussian Splatting for Self-Driving Scene Reconstruction](https://arxiv.org/abs/2603.12647) — `reconstruction` `gaussian-splatting` `autonomous driving` `robustness`
 - [MonoEM-GS: Monocular Expectation-Maximization Gaussian Splatting SLAM](https://arxiv.org/abs/2604.10593) — `slam` `gaussian-splatting` `monocular`
@@ -37,6 +38,7 @@
 - [Pi-GS: Sparse-View Gaussian Splatting with Dense π^3 Initialization](https://arxiv.org/abs/2602.03327) — `nerf` `gaussian-splatting`
 - [The Role of Initialization in 3D Gaussian Splatting](https://arxiv.org/abs/2603.20714) — `gaussian-splatting` — [code](https://github.com/deivse/ivd_splat)
 - [Transcoding a 3D Gaussian Splatting Model from a Plenoptic Point Cloud or Mesh without the Original Multi-view Images](https://arxiv.org/abs/2605.21051) — `gaussian-splatting` — Workshop
+- [What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry](https://arxiv.org/abs/2612.47553) — `nerf` `gaussian-splatting` — [code](https://github.com/KunalChavan245/3D-scene-reconstruction-from-few-images)
 ## 2025
 
 - [CoMapGS: Covisibility Map-based Gaussian Splatting for Sparse Novel View Synthesis](https://arxiv.org/abs/2503.20998) — `gaussian-splatting`
